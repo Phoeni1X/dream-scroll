@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3d9fda">
+  <meta name="description" content="梦想长卷课堂演示：写下梦想，看见未来的自己。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ffc957'/%3E%3Cpath d='M32 10c2 13 9 20 22 22-13 2-20 9-22 22-2-13-9-20-22-22 13-2 20-9 22-22z' fill='white'/%3E%3C/svg%3E">
+  <title>梦想长卷 · 看见未来的自己</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#create">跳到梦想创作</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="梦想长卷首页">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>梦想长卷</span>
+    </a>
+    <nav class="site-nav" aria-label="主要导航">
+      <a href="#create">创作梦想</a>
+      <a href="#dream-gallery">梦想画廊</a>
+      <a href="#about">关于活动</a>
+    </nav>
+    <p class="privacy-pill">
+      <span aria-hidden="true">●</span>
+      无需登录 · 本地生成
+    </p>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-cloud hero-cloud-one" aria-hidden="true"></div>
+      <div class="hero-cloud hero-cloud-two" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">写给每一个仰望天空的孩子</p>
+        <h1 id="hero-title">在这里，<br><span>看见未来的自己</span></h1>
+        <p class="hero-copy">
+          写下你的梦想，让勇气、好奇心和每一个小小行动，
+          一起变成属于你的梦想长卷。
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#create">
+            开始创作
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="text-link" href="#dream-gallery">先看看大家的梦想</a>
+        </div>
+        <ul class="hero-steps" aria-label="创作流程">
+          <li><strong>01</strong><span>写下梦想</span></li>
+          <li><strong>02</strong><span>等待画卷展开</span></li>
+          <li><strong>03</strong><span>带走你的勇气</span></li>
+        </ul>
+      </div>
+      <div class="hero-note" aria-hidden="true">
+        <span>梦想没有标准答案</span>
+        <strong>认真想过，就已经很勇敢</strong>
+      </div>
+    </section>
+
+    <section class="dream-ticker" aria-label="梦想职业示例">
+      <div class="ticker-track">
+        <span>宇航员</span><i>✦</i>
+        <span>医生</span><i>✦</i>
+        <span>教师</span><i>✦</i>
+        <span>画家</span><i>✦</i>
+        <span>科学家</span><i>✦</i>
+        <span>运动员</span><i>✦</i>
+        <span>工程师</span><i>✦</i>
+        <span>音乐家</span><i>✦</i>
+        <span aria-hidden="true">宇航员</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">医生</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">教师</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">画家</span><i aria-hidden="true">✦</i>
+      </div>
+    </section>
+
+    <section class="create-section section-shell" id="create" aria-labelledby="create-title">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR DREAM, YOUR STORY</p>
+        <h2 id="create-title">把心里的未来，告诉天空</h2>
+        <p>不需要写得很完美。只要是你认真想过的，就值得被画下来。</p>
+      </div>
+
+      <div class="create-layout">
+        <aside class="inspiration-panel">
+          <p class="panel-kicker">梦想提示卡</p>
+          <blockquote>
+            “我想成为一名医生，<br>
+            让生病的人少一点害怕。”
+          </blockquote>
+          <div class="inspiration-line"></div>
+          <p>可以想一想：</p>
+          <ul>
+            <li>你想成为怎样的人？</li>
+            <li>你想解决什么问题？</li>
+            <li>你想把温暖带给谁？</li>
+          </ul>
+          <div class="panel-stars" aria-hidden="true">✦　·　✧　·　✦</div>
+        </aside>
+
+        <div class="form-card">
+          <form id="dream-form" novalidate>
+            <div class="field-row">
+              <label class="field">
+                <span>你的名字或昵称 <small>选填</small></span>
+                <input id="child-name" name="name" type="text" maxlength="16" autocomplete="off" placeholder="例如：小雪">
+              </label>
+              <label class="field">
+                <span>我想帮助…… <small>选填</small></span>
+                <input id="help-target" name="helpTarget" type="text" maxlength="28" autocomplete="off" placeholder="例如：家乡的小朋友">
+              </label>
+            </div>
+
+            <fieldset class="preset-fieldset">
+              <legend>点一个梦想，或者写下你自己的</legend>
+              <div class="career-tags" id="career-tags" role="group" aria-label="梦想职业快捷选择">
+                <button type="button" class="career-tag" data-preset-index="0">宇航员</button>
+                <button type="button" class="career-tag" data-preset-index="1">医生</button>
+                <button type="button" class="career-tag" data-preset-index="2">教师</button>
+                <button type="button" class="career-tag" data-preset-index="3">画家</button>
+                <button type="button" class="career-tag" data-preset-index="4">科学家</button>
+                <button type="button" class="career-tag" data-preset-index="5">运动员</button>
+                <button type="button" class="career-tag" data-preset-index="6">工程师</button>
+                <button type="button" class="career-tag" data-preset-index="7">音乐家</button>
+              </div>
+            </fieldset>
+
+            <label class="field dream-field" for="dream-input">
+              <span>我的梦想是……</span>
+              <textarea id="dream-input" name="dream" rows="5" maxlength="120" required aria-describedby="dream-hint dream-error" placeholder="我想成为一名……因为……"></textarea>
+            </label>
+            <div class="field-meta">
+              <p id="dream-hint">可以写职业，也可以写你想创造的改变。</p>
+              <p class="character-count"><span id="character-count">0</span>/120</p>
+            </div>
+            <p class="form-error" id="dream-error" role="alert"></p>
+
+            <button class="button button-generate" id="generate-button" type="submit">
+              <span>生成我的梦想长卷</span>
+              <span class="button-spark" aria-hidden="true">✦</span>
+            </button>
+            <p class="local-note">你的文字只在这台设备上生成，不会上传到网络。</p>
+          </form>
+
+          <div class="generation-overlay" id="generation-overlay" hidden>
+            <div class="generation-orbit" aria-hidden="true">
+              <span>✦</span>
+              <i></i>
+            </div>
+            <p class="panel-kicker">梦想正在展开</p>
+            <h3 id="generation-status" aria-live="polite">倾听你的梦想</h3>
+            <ol class="generation-steps" id="generation-steps">
+              <li class="is-active"><span>1</span>倾听你的梦想</li>
+              <li><span>2</span>寻找梦想的颜色</li>
+              <li><span>3</span>把勇气画进天空</li>
+              <li><span>4</span>展开属于你的长卷</li>
+            </ol>
+            <button class="button button-quiet" id="cancel-generation" type="button">返回修改</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="result-section section-shell" id="dream-result" aria-labelledby="result-title" hidden>
+      <div class="result-heading">
+        <div>
+          <p class="eyebrow">YOUR DREAM SCROLL</p>
+          <h2 id="result-title">你的梦想，已经有了光</h2>
+        </div>
+        <div class="theme-chip" id="theme-chip">
+          <span id="theme-icon" aria-hidden="true">★</span>
+          <span id="theme-name">未来探索者</span>
+        </div>
+      </div>
+
+      <div class="canvas-frame">
+        <canvas id="dream-canvas" width="1600" height="900" aria-label="生成的梦想长卷"></canvas>
+        <p class="canvas-caption">每一幅长卷，都从一句真心话开始。</p>
+      </div>
+
+      <div class="result-actions">
+        <button class="button button-primary" id="download-button" type="button">下载梦想长卷</button>
+        <button class="button button-secondary" id="share-button" type="button">分享给同学看</button>
+        <button class="button button-quiet" id="restart-button" type="button">再创作一次</button>
+      </div>
+    </section>
+
+    <section class="dialogue-section section-shell" id="dream-dialogue" aria-labelledby="dialogue-title" hidden>
+      <div class="dialogue-layout">
+        <div class="assistant-portrait" aria-hidden="true">
+          <span>✦</span>
+        </div>
+        <div class="dialogue-content">
+          <p class="eyebrow">梦想助手</p>
+          <h2 id="dialogue-title">梦想不是等来的，是一步一步走近的</h2>
+          <div class="chat-window" id="chat-window" aria-live="polite">
+            <div class="chat-message assistant-message">
+              <p id="assistant-reply">写下梦想以后，我们就能一起想想第一步。</p>
+            </div>
+          </div>
+          <div class="question-buttons" aria-label="继续问梦想助手">
+            <button type="button" data-question="first-step">我现在可以做什么？</button>
+            <button type="button" data-question="skills">这个梦想需要哪些本领？</button>
+            <button type="button" data-question="difficulty">遇到困难怎么办？</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="dream-gallery" aria-labelledby="gallery-title">
+      <div class="section-shell">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">A SKY FULL OF DREAMS</p>
+          <h2 id="gallery-title">一片天空，装得下很多种未来</h2>
+          <p>没有大小之分，也没有标准答案。看看这些认真又温暖的梦想。</p>
+        </div>
+        <div class="gallery-grid">
+          <article class="dream-card dream-card-space">
+            <span class="card-number">01</span>
+            <div class="card-symbol" aria-hidden="true">🚀</div>
+            <p>“我想去太空看看，也想知道星星为什么会发光。”</p>
+            <strong>星际探索者</strong>
+          </article>
+          <article class="dream-card dream-card-medical">
+            <span class="card-number">02</span>
+            <div class="card-symbol" aria-hidden="true">✚</div>
+            <p>“我想让看病的小朋友不那么紧张和害怕。”</p>
+            <strong>生命守护者</strong>
+          </article>
+          <article class="dream-card dream-card-art">
+            <span class="card-number">03</span>
+            <div class="card-symbol" aria-hidden="true">🎨</div>
+            <p>“我想画下家乡的春天，让更多人看见这里的美。”</p>
+            <strong>世界描绘者</strong>
+          </article>
+          <article class="dream-card dream-card-education">
+            <span class="card-number">04</span>
+            <div class="card-symbol" aria-hidden="true">📖</div>
+            <p>“我想当老师，陪孩子们找到自己喜欢的事情。”</p>
+            <strong>知识点灯人</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-shell" id="about" aria-labelledby="about-title">
+      <div class="about-quote" aria-hidden="true">“</div>
+      <div class="about-content">
+        <p class="eyebrow">关于这次活动</p>
+        <h2 id="about-title">我们不能替孩子决定未来，<br>但可以认真听他们讲一次。</h2>
+        <p>
+          “梦想长卷”是一份课堂演示工具。它不会把孩子输入的内容上传到网络，
+          也不会评价哪一种梦想更好。我们希望每个孩子都能在这里感受到：
+          自己的想法值得被听见，而通往未来的第一步，可以从今天开始。
+        </p>
+        <ul class="about-points">
+          <li><span>01</span>无需账号，不收集个人信息</li>
+          <li><span>02</span>断网也能完成创作和下载</li>
+          <li><span>03</span>鼓励行动，不承诺固定的未来</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#top">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>梦想长卷</span>
+    </a>
+    <p>愿每一个认真说出的梦想，都能得到温柔而坚定的回应。</p>
+    <a href="#top">回到天空 ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

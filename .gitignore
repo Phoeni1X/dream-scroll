@@ -1,0 +1,5 @@
+.superpowers/
+artifacts/
+node_modules/
+*.log
+gh-auth-*.txt
